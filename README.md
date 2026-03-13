@@ -1,1 +1,3 @@
-# Data-structure-practical-program-22
+# Hello World Program
+
+print("Hello, World!")# Data-structure-practical-program-22
